@@ -12,8 +12,8 @@ This guide will help you install and set up the Task Manager application on your
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/username/task-manager.git
-cd task-manager
+git clone https://github.com/ZiroPoro/DevSecOps.git
+cd DevSecOps
 ```
 
 ### 2. Verify Python Installation

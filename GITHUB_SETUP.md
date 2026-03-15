@@ -15,11 +15,9 @@
 ### 2. Подключение локального репозитория к GitHub
 
 ```bash
-git remote add origin https://github.com/ВАШ_USERNAME/task-manager.git
-git push -u origin master
-git push origin develop
-git push origin feature/add-task-export
-git push --tags
+git remote add origin https://github.com/ZiroPoro/DevSecOps.git
+git push -u origin main
+git push origin branch1
 ```
 
 ### 3. Создание Issues (задач)
@@ -105,10 +103,9 @@ The application supports task priorities (low, medium, high) and filtering by co
 
 This project is developed as part of the DevSecOps course assignment.
 
-**Developer:** [Ваше имя]
+**Developer:** ZiroPoro
 **Course:** DevSecOps
-**Institution:** [Название учебного заведения]
-**GitHub:** [Ваш GitHub профиль]
+**GitHub:** https://github.com/ZiroPoro
 ```
 
 #### Tasks
@@ -117,10 +114,10 @@ This project is developed as part of the DevSecOps course assignment.
 
 This section contains a list of tasks/issues for the project:
 
-1. [Issue #1: Add task categories feature](https://github.com/username/task-manager/issues/1)
-2. [Issue #2: Fix task ID generation bug](https://github.com/username/task-manager/issues/2)
-3. [Issue #3: Improve error messages](https://github.com/username/task-manager/issues/3)
-4. [Issue #4: Add unit tests](https://github.com/username/task-manager/issues/4)
+1. [Issue #1: Add task categories feature](https://github.com/ZiroPoro/DevSecOps/issues/1)
+2. [Issue #2: Fix task ID generation bug](https://github.com/ZiroPoro/DevSecOps/issues/2)
+3. [Issue #3: Improve error messages](https://github.com/ZiroPoro/DevSecOps/issues/3)
+4. [Issue #4: Add unit tests](https://github.com/ZiroPoro/DevSecOps/issues/4)
 
 *(Добавьте ссылки на ваши issues)*
 ```
@@ -157,17 +154,15 @@ git push origin master
 1. Создайте новый репозиторий на GitHub (например, `task-manager-fork`)
 2. Склонируйте основной репозиторий:
 ```bash
-git clone https://github.com/ВАШ_USERNAME/task-manager.git task-manager-fork
-cd task-manager-fork
+git clone https://github.com/ZiroPoro/DevSecOps.git DevSecOps-fork
+cd DevSecOps-fork
 ```
 
 3. Измените remote:
 ```bash
-git remote set-url origin https://github.com/ВАШ_USERNAME/task-manager-fork.git
-git push -u origin master
-git push origin develop
-git push origin feature/add-task-export
-git push --tags
+git remote set-url origin https://github.com/ZiroPoro/DevSecOps-fork.git
+git push -u origin main
+git push origin branch1
 ```
 
 ### 10. Обновление резюме
