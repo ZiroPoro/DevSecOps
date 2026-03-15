@@ -17,9 +17,9 @@ The application provides an intuitive interface for organizing your work and per
 
 This project is developed as part of the DevSecOps course assignment to demonstrate Git Flow workflow and GitHub best practices.
 
-**Developer:** Student Name  
+**Developer:** ZiroPoro  
 **Course:** DevSecOps  
-**Institution:** [Your Institution]
+**GitHub:** https://github.com/ZiroPoro
 
 ## Links
 
@@ -37,7 +37,7 @@ See [install.md](install.md) for detailed installation instructions.
 
 ## Version
 
-Current version: **1.0.1**
+Current version: **1.1.0**
 
 ## License
 
