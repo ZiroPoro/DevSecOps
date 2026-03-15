@@ -11,6 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Task priority feature (low/medium/high)
 - Task filtering functionality (by completion status and priority)
 - Task export functionality
+- Features documentation page
+
+### Changed
+- Updated developer info in README
+
+## [1.1.0] - 2026-03-15
+
+### Added
+- features.md documentation file
 
 ## [1.0.1] - 2024-01-XX
 
@@ -40,7 +49,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 - N/A
 
-[Unreleased]: https://github.com/username/task-manager/compare/v1.0.1...HEAD
-[1.0.1]: https://github.com/username/task-manager/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/username/task-manager/releases/tag/v1.0.0
+[Unreleased]: https://github.com/ZiroPoro/DevSecOps/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/ZiroPoro/DevSecOps/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/ZiroPoro/DevSecOps/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/ZiroPoro/DevSecOps/releases/tag/v1.0.0
 
