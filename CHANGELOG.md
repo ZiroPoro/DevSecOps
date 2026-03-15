@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Task priority feature (low/medium/high)
 - Task filtering functionality (by completion status and priority)
 - Task export functionality
+- Contributing guide
+
+### Changed
+- Developer info updated to ZiroPoro in README
 
 ## [1.0.1] - 2024-01-XX
 
