@@ -29,7 +29,7 @@ This project is developed as part of the DevSecOps course assignment to demonstr
 
 ## Network Branching Diagram
 
-![Git Flow Network](network-diagram.png)
+![Git Flow Network]()
 
 ## Getting Started
 
